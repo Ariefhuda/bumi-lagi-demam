@@ -1,0 +1,11 @@
+# dependensi (pasang ulang dengan npm install)
+node_modules/
+# hasil render (bisa dibuat ulang)
+bumi-lagi-demam/out/
+sampel-animation-studio/out/
+dist/
+# file sementara
+.DS_Store
+.env
+*.blend1
+.git-kosong-lama/
